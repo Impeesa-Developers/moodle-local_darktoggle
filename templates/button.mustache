@@ -1,0 +1,24 @@
+{{!
+    This file is part of local_darktoggle, a plugin for Moodle - https://moodle.org/
+    Copyright 2026 Impeesa Developers (https://github.com/Impeesa-Developers). GNU GPL v3 or later.
+}}
+{{!
+    @template local_darktoggle/button
+
+    The sun and moon button. toggle.js changes the icon and the label.
+
+    Context variables required for this template:
+    * floating - Whether it goes in a corner, for pages without a navigation bar.
+
+    Example context (json):
+    {
+        "floating": false
+    }
+}}
+<div class="{{#floating}}position-fixed top-0 end-0 m-2 z-3{{/floating}}{{^floating}}d-flex align-items-center{{/floating}}">
+    <button type="button" class="btn btn-icon" data-action="darktoggle"
+            data-todark="{{#str}}todark, local_darktoggle{{/str}}" data-tolight="{{#str}}tolight, local_darktoggle{{/str}}"
+            aria-label="{{#str}}todark, local_darktoggle{{/str}}">
+        <i class="icon fa fa-moon fa-fw m-0" aria-hidden="true"></i>
+    </button>
+</div>

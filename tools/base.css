@@ -1,0 +1,72 @@
+/* Written by hand: what cannot be worked out from Boost's stylesheet.
+ * The variables follow the ideas of the dark palette of Moodle 5.3 (scss/moodle/dark.scss). */
+[data-bs-theme="dark"] {
+    --bs-white: #292e33;
+    --bs-gray-100: #1d2125;
+    --bs-gray-200: #343a40;
+    --bs-gray-300: #495057;
+    --bs-gray-400: #6a737b;
+    --bs-gray-500: #a5acb3;
+    --bs-gray-600: #ced4da;
+    --bs-gray-700: #dee2e6;
+    --bs-gray-800: #e9ecef;
+    --bs-gray-900: #f8f9fa;
+    --bs-black: #f8f9fa;
+    --bs-border-color: #495057;
+    --bs-link-color: color-mix(in srgb, var(--bs-primary) 45%, #fff);
+    --bs-link-hover-color: color-mix(in srgb, var(--bs-primary) 25%, #fff);
+}
+[data-bs-theme="dark"] a:not(.btn, .nav-link, .dropdown-item, .list-group-item, .page-link, .badge, [class*="text-"]) {
+    color: var(--bs-link-color);
+}
+[data-bs-theme="dark"] a:not(.btn, .nav-link, .dropdown-item, .list-group-item, .page-link, .badge, [class*="text-"]):hover {
+    color: var(--bs-link-hover-color);
+}
+/* The page itself is the darkest surface, and panels stand out from it. */
+[data-bs-theme="dark"] body,
+[data-bs-theme="dark"] body #page,
+[data-bs-theme="dark"] body #page.drawers .main-inner,
+[data-bs-theme="dark"] body #region-main {
+    background-color: #1d2125;
+}
+[data-bs-theme="dark"] .navbar.fixed-top {
+    border-bottom-color: #495057;
+}
+/* "White" and "light" mean a raised surface in Moodle. */
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .bg-light {
+    background-color: #292e33 !important;
+}
+[data-bs-theme="dark"] .text-dark:not([class*="bg-"], .badge),
+[data-bs-theme="dark"] .bg-light.text-dark,
+[data-bs-theme="dark"] .bg-white.text-dark {
+    color: #dee2e6 !important;
+}
+[data-bs-theme="dark"] .text-primary { color: var(--bs-link-color) !important; }
+[data-bs-theme="dark"] .text-danger { color: #e79489 !important; }
+[data-bs-theme="dark"] .text-success { color: #86af83 !important; }
+[data-bs-theme="dark"] .text-info { color: #66c0cb !important; }
+
+/* Loading placeholders, the floating help button and the buttons which open the side panels. */
+[data-bs-theme="dark"] .bg-pulse-grey {
+    background-color: #495057;
+    animation: none;
+}
+[data-bs-theme="dark"] .btn-icon.bg-secondary {
+    background-color: #495057 !important;
+    color: #f8f9fa !important;
+}
+[data-bs-theme="dark"] .drawer-toggler .btn,
+[data-bs-theme="dark"] .drawer .drawerheader .btn {
+    color: #dee2e6;
+}
+[data-bs-theme="dark"] .drawer-toggler .btn .icon,
+[data-bs-theme="dark"] .drawer .drawerheader .btn .icon,
+[data-bs-theme="dark"] .btn-icon.bg-secondary .icon {
+    color: inherit !important;
+}
+
+/* Text the authors of a course coloured by hand: toggle.js sets these classes after measuring the contrast. */
+[data-bs-theme="dark"] .darktoggle-onlight,
+[data-bs-theme="dark"] .darktoggle-onlight a { color: #1d2125 !important; }
+[data-bs-theme="dark"] .darktoggle-lift { color: #dee2e6 !important; }
